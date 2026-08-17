@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segurança Digital Simples - Guia de Proteção do Sérgio</title>
+    <style>
+        :root {
+            --cor-fundo: #F4F7FA;
+            --cor-superficie: #FFFFFF;
+            --cor-texto: #1E293B;
+            --cor-texto-suave: #475569;
+            --cor-principal: #0F52BA;
+            --cor-principal-hover: #083A88;
+            --cor-secundaria: #0284C7;
+            --cor-destaque: #D97706;
+            --cor-sucesso: #16A34A;
+            --cor-perigo: #DC2626;
+            --cor-borda: #E2E8F0;
+            --cor-alerta-fundo: #FEF3C7;
+            --cor-alerta-borda: #FDE68A;
+            --cor-alerta-texto: #92400E;
+            --sombra-suave: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025);
+            --sombra-card: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            --raio-borda: 16px;
+            --tamanho-fonte-base: 1.25rem;
+            --largura-maxima: 1100px;
+        }
+
+        /* Tema Escuro para Acessibilidade Noturna */
+        body.modo-escuro {
+            --cor-fundo: #0F172A;
+            --cor-superficie: #1E293B;
+            --cor-texto: #F8FAFC;
+            --cor-texto-suave: #CBD5E1;
+            --cor-principal: #38BDF8;
+            --cor-principal-hover: #7DD3FC;
+            --cor-secundaria: #38BDF8;
+            --cor-borda: #334155;
+            --cor-alerta-fundo: #451A03;
+            --cor-alerta-borda: #78350F;
+            --cor-alerta-texto: #FDE68A;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            font-size: var(--tamanho-fonte-base);
+            line-height: 1.8;
+            color: var(--cor-texto);
+            background-color: var(--cor-fundo);
+            transition: background-color 0.3s ease, color 0.3s ease, font-size 0.2s ease;
+            padding-bottom: 60px;
+        }
+
+        .cabecalho-principal {
+            background: linear-gradient(135deg, #0A2540 0%, #0F52BA 100%);
+            color: #FFFFFF;
+            padding: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .conteudo-cabecalho {
+            max-width: var(--largura-maxima);
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .marca-pagina {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-align: center;
+        }
+
+        .icone-escudo {
+            font-size: 2.8rem;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 10px 18px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .titulo-pagina {
+            font-size: 2.2rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+        }
+
+        .subtitulo-pagina {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            font-weight: 400;
+        }
+
+        /* Painel de Controles de Acessibilidade */
+        .painel-acessibilidade {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 12px 20px;
+            border-radius: 40px;
+            align
